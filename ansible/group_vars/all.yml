@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/krazykrush/devops-ci-app"
+app_tag: "a635cd48dc89406b8053d3ea0b809b628442e0ba"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
